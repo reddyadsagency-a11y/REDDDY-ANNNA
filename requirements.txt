@@ -1,0 +1,3 @@
+# External dependency used by bot.py
+# Compatible with the async Application / handlers API used in the code.
+python-telegram-bot==21.10
